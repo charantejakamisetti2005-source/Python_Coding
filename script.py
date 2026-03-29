@@ -1,0 +1,5 @@
+print("Hello World\nHello World\nHello World")
+print("String Manipulation Exercise")
+print('String Concatenation is done with "+" sign')
+print('e.g print("Hello"+"Charan")')
+print("New lines can be created with a backslash and n")

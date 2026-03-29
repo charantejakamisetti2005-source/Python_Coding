@@ -1,0 +1,13 @@
+list=[1,2,3,4,5,6,7,8,9,10]
+#print(list[1:6:3])
+#list.sort()
+#list.reverse()
+#list.append(25)
+#list.insert(2,25)
+#list.extend([25,26,30])
+#list[1]=30
+#list[1:4]=[25,26,30]
+#list.remove(2)
+print(list.pop(4))
+#print(list.count(2))
+print(list)

@@ -1,0 +1,5 @@
+length=len("Charan teja")
+print("Your name has "+str(length)+" characters")
+new_length=str(length)
+print(type(new_length))
+print(type(length))
